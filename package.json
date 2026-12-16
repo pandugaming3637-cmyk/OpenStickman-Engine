@@ -1,0 +1,1 @@
+{"name":"openstickman-engine","private":true,"type":"module","scripts":{"test":"node test-v731.mjs && node test-v77.mjs"}}
